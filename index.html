@@ -126,7 +126,7 @@ h1 {
 .priority-arrow {
   flex: 1;
   height: 3px;
-  background: linear-gradient(to right, #00bcd4, rgba(0,188,212,0.1));
+  background: linear-gradient(to right, rgba(0,188,212,0.1), #00bcd4);
   border-radius: 2px;
   position: relative;
 }
@@ -136,7 +136,7 @@ h1 {
   right: -6px;
   top: 50%;
   transform: translateY(-50%);
-  border-left: 7px solid rgba(0,188,212,0.25);
+  border-left: 7px solid #00bcd4;
   border-top: 4px solid transparent;
   border-bottom: 4px solid transparent;
 }
@@ -145,7 +145,7 @@ h1 {
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #00bcd4;
+  color: #37474f;
   margin-right: 10px;
   white-space: nowrap;
 }
@@ -154,7 +154,7 @@ h1 {
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #37474f;
+  color: #00bcd4;
   margin-left: 10px;
   white-space: nowrap;
 }
@@ -231,9 +231,9 @@ h1 {
     <div class="lane-header"><span class="lane-tag">Linha 2 — Prioridades</span></div>
     <div class="lane priority-lane" id="lane-1"></div>
     <div class="priority-indicator">
-      <span class="priority-label-left">&#9733; Mais importante</span>
+      <span class="priority-label-left">Menos importante</span>
       <div class="priority-arrow"></div>
-      <span class="priority-label-right">Menos importante</span>
+      <span class="priority-label-right">Mais importante &#9733;</span>
     </div>
     <div class="col-numbers" id="col-numbers"></div>
   </div>
